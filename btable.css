@@ -1,0 +1,16 @@
+body
+{
+   background: #EEAECA;
+background: radial-gradient(circle,rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+}
+h1
+{
+    padding:90px;
+    letter-spacing: 10px;
+}
+h5
+{
+    position: relative;
+    bottom: 90px;
+}
+

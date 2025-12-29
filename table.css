@@ -1,0 +1,16 @@
+body
+{
+    background-color: blanchedalmond;
+}
+ol
+{
+    list-style: lower-alpha;
+}
+.h
+{
+    list-style: circle;
+}
+ul
+{
+ list-style: upper-roman;   
+}

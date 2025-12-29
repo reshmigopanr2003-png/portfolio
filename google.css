@@ -1,0 +1,100 @@
+body
+{
+    background-color: white;
+    border:400px
+    
+    
+}
+.center
+{
+    background-color: lightblue;
+    box-shadow: 10px;
+    width:1000px;
+    left:100px;
+    border-radius: 50px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+h1,h4,p,img
+{
+    position: relative;
+    left:50px;
+    color:black;
+
+
+}
+h5
+{
+    color:blue;
+    position: relative;
+    left: 350px;
+    right:300px;
+    bottom:90px;
+    padding: 10px;
+    width:300px;
+
+}
+
+h3
+{
+   position: relative;
+   color: blue;
+    left: 600px;
+    bottom:90px;
+    padding: 10px;
+    width:300px;  
+}
+  
+button
+{
+    position: relative;
+    left: 750px;
+    background-color: blue;
+    bottom:140px;
+    border-radius: 40px;
+    font-size: 14px;
+   
+}
+.l
+{
+    color: blue;
+    position: relative;
+    left: 710px;
+    bottom:142px;
+    padding: 10px;
+    width:500px; 
+     
+}
+div
+{
+    color:blue;
+    position: relative;
+    left: 650px;
+    bottom:160px;
+    padding: 10px;
+    width:500px; 
+    top:50px;
+    text-decoration: none;
+    word-spacing: 10px;
+        
+}
+p
+{
+    position: relative;
+    bottom:400px;
+    top:100px;
+    left:10px;
+}
+input
+{
+position: relative;
+left:350px;
+bottom:90px;
+padding: 10px;
+width:300px;
+
+}
+.hu
+{
+    position: relative;
+    top: 100px;
+}

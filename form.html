@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <form>
+    <h1>My feedback form</h1>
+      <ul>
+        <li>
+         <label for="name"> Name:</label>
+  <input type="text" id="name"name="name"><br>
+  </li>
+  <li>
+  <label for="email">Email:</label>
+  <input type="text"id="email" name="email"><br>
+  </li>
+  <li>
+  <label for="password">Password:</label>
+  <input type="text"id="password" name="password"><br>
+  </li>
+  </ul>
+  <ul>
+    <li>
+    <p>please check all the emotions that apply to you:</p>
+    </li>
+    <li>
+          <label for="angry">Angry</label>
+          <input type="checkbox" id="angry" name="angry" value="angry"checked>
+      </li>
+      <li>
+          <label for="sad">Sad </label>
+          <input type="checkbox" id="sad" name="sad" value="sad">
+      </li>
+      <li>
+          <label for="happy"> Happy</label>
+          <input type="checkbox" id="happy" name="happy" value="happy">
+      </li>
+      <li>
+          <label for="ambivalent"> Ambivalent</label>
+          <input type="checkbox" id="ambivalent" name="ambivalent" value="ambivalent">
+      </li>
+      </ul>
+      <ul>
+        <li>
+        <p>How satisfied were you with our services?</p>
+        </li>
+        <li>
+          <label for="very satisfied">Very satisfied</label>
+          <input type="radio" id="very satisfied" name="very satisfied" value="very satisfied"checked>
+        </li>
+        <li>
+          <label for="satisfied">Satisfied</label>
+          <input type="radio"id="satisfied"name="satisfied"value="satisfied"> 
+        </li>
+          <li>
+            <label for="didn't care">didn't care</label>
+            <input type="radio"id="didn't care"name="didn't care"value="didn't care">
+          </li>
+          <li>
+            <label for="dissatisfied">Dissatisfied</label>
+            <input type="radio"id="dissatisfied"name="dissatisfied"value="dissatisfied">
+          </li>
+          <li>
+            <label for="very dissatisfied">Very Dissatisfied</label>
+            <input type="radio"id="very dissatisfied"name="very dissatisfied"value="very dissatisfied">
+          </li>
+      </ul>
+      <ul>
+        <li>
+      <p>Further comments:<input type="textarea" style="width: 100; height:50;"></p>
+      </li>
+      <li>
+      <p>
+        <strong>Bio photo:</strong>
+        <input type="file"id="bio photo"name="bio photo">
+      </p>
+      </li>
+      <li>
+      <p>
+        <strong>Location visited:</strong>
+        <select id="location"name="location">
+          <option value="">Select location</option>
+          <option value="loc_a">Location A</option>
+          <option value="loc_b">Location B</option>
+          <option value="loc_c">Location C</option>
+        </select>
+      </p>
+      </li>
+      <li>
+      <input type="submit"value="submit">
+      </li>
+      </ul>
+      </form>
+</body>
+</html>

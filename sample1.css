@@ -1,0 +1,63 @@
+ p
+{
+    color:blue;
+    letter-spacing:2cap;
+    border: 1px solid black;
+    margin-top: 100px;
+    margin-bottom: 150px;
+    margin-left:100px ;
+    margin-right: 100;
+} 
+ol
+{
+background-color: aqua;
+color: blue;
+height: 100px;
+width: 100px;
+font-size: 20px;
+font-family: Georgia, 'Times New Roman', Times, serif; 
+text-align: center;
+line-height: normal;
+letter-spacing: 0cap;
+text-decoration: double;
+background-repeat:repeat;
+background-position: 2cap;
+}
+body
+{
+    background-image:white;
+    border:1px solid black;
+    width: 300px;
+    margin:100px 50px 60px 40px;
+    padding:50px 50px 100px 100px;
+}
+
+.h
+{
+    border: 1px double black;
+    padding-left: 50px;
+    padding-bottom: 60px;
+    padding-right: 50px;
+    padding-top: 50px;
+    text-shadow: 2px 2px;
+    position:static;
+     bottom:0px;
+    left: 0px;
+   
+}
+
+div
+{
+    background-color: blueviolet;
+    color:black;
+    border: 1px solid black;
+    padding: 10px 10px;
+    margin: 10px 10px;
+
+}
+ul
+{
+    background-color: blanchedalmond;
+    list-style-type: style leading ;
+}
+
